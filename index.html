@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felipe Farra — Eu sou a farra | Forró</title>
+<meta name="description" content="Site oficial do Felipe Farra. Ouça o CD Newstalgia 2.0, conheça os hits e contrate o show pelo WhatsApp.">
+<meta name="theme-color" content="#ff6b1a">
+<meta name="robots" content="noindex,nofollow"><!-- PRÉVIA: remover esta linha ao publicar de vez -->
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Felipe Farra — Eu sou a farra">
+<meta property="og:description" content="Ouça o CD Newstalgia 2.0 e contrate o show do Felipe Farra.">
+<meta property="og:image" content="assets/capa-newstalgia.jpg">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preload" href="assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MusicGroup","name":"Felipe Farra","genre":"Forró",
+ "url":"https://www.instagram.com/felipefarra/",
+ "sameAs":["https://www.instagram.com/felipefarra/","https://suamusica.com.br/FelipeFarraFF"]}
+</script>
+<style>
+@font-face{font-family:Anton;src:url(assets/fonts/anton.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Archivo;src:url(assets/fonts/archivo.woff2) format("woff2");font-weight:400 800;font-display:swap}
+
+:root{
+  --ink:#140a06; --ink2:#1f110a; --cream:#fff3dc;
+  --orange:#ff6b1a; --red:#e5301c; --yellow:#ffc933; --pink:#ff3d7f; --blue:#1b9be0;
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Archivo,system-ui,sans-serif;font-weight:500;line-height:1.55;color:var(--cream);background:var(--ink);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+/* textura de cartaz impresso, por cima de tudo */
+body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;background:var(--grain);opacity:.16;mix-blend-mode:multiply}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{width:min(100% - 2*var(--pad),1240px);margin-inline:auto}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.95;letter-spacing:.01em}
+h2{font-size:clamp(2.6rem,7vw,5.6rem)}
+.eyebrow{display:inline-flex;align-items:center;gap:.6em;font-weight:800;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--yellow)}
+.eyebrow::before{content:"";width:.7em;height:.7em;border-radius:50%;background:currentColor;box-shadow:0 0 0 4px rgba(255,201,51,.25);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(255,201,51,0)}}
+
+/* ---- letras recortadas (assinatura visual das capas dele) ---- */
+.rl{display:inline-block;background:var(--bg);color:var(--fg);padding:.05em .15em .03em;margin:0 .025em;line-height:1;
+  transform:translateY(var(--y)) rotate(var(--r))}
+.rl:nth-child(3n+1){clip-path:polygon(2% 8%,40% 0,100% 5%,97% 55%,100% 96%,55% 100%,0 94%,3% 50%)}
+.rl:nth-child(3n+2){clip-path:polygon(0 3%,60% 6%,100% 0,98% 45%,100% 100%,38% 94%,3% 100%,5% 48%)}
+.rl:nth-child(3n){clip-path:polygon(4% 0,100% 8%,96% 50%,100% 92%,50% 100%,0 96%,6% 60%)}
+[data-ransom]{word-spacing:.12em;filter:drop-shadow(0 .05em 0 rgba(20,10,6,.45))}
+.w{display:inline-block;white-space:nowrap}
+/* :nth-child agora conta dentro de cada palavra; mantém a variação dos recortes */
+
+/* ---- botões ---- */
+.btn{display:inline-flex;align-items:center;gap:.7em;font:inherit;font-weight:800;font-size:.95rem;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;
+  padding:1.05em 1.7em;border-radius:999px;border:2px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s}
+.btn svg{width:1.1em;height:1.1em;flex:none}
+.btn.solid{background:var(--ink);color:var(--cream);box-shadow:0 6px 0 rgba(0,0,0,.35)}
+.btn.solid:hover{transform:translateY(-3px);box-shadow:0 9px 0 rgba(0,0,0,.35)}
+.btn.line{border-color:currentColor;color:var(--cream)}
+.btn.line:hover{background:var(--cream);color:var(--ink)}
+.btn.hot{background:var(--orange);color:var(--ink);box-shadow:0 6px 0 #a63d08}
+.btn.hot:hover{transform:translateY(-3px);box-shadow:0 9px 0 #a63d08}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+
+/* ---- NAV ---- */
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,backdrop-filter .3s,padding .3s;padding:18px 0}
+.nav.on{background:rgba(20,10,6,.82);backdrop-filter:blur(14px);padding:10px 0;box-shadow:0 1px 0 rgba(255,243,220,.08)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.nav img{height:34px;width:auto;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
+.nav ul{display:flex;gap:34px;list-style:none;margin-left:auto}
+.nav li a{text-decoration:none;font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;opacity:.9;position:relative}
+.nav li a::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--yellow);transition:width .25s}
+.nav li a:hover::after{width:100%}
+.nav .btn{padding:.75em 1.3em;font-size:.8rem}
+
+/* ---- HERO ---- */
+.hero{position:relative;isolation:isolate;min-height:100svh;display:flex;align-items:center;overflow:hidden;
+  background:radial-gradient(70% 80% at 72% 40%,#ffa63a 0%,var(--orange) 45%,#d6360b 100%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-3;opacity:.5;
+  background:radial-gradient(rgba(110,25,0,.55) 1.3px,transparent 1.7px) 0 0/10px 10px;
+  -webkit-mask:linear-gradient(100deg,#000 0,transparent 55%);mask:linear-gradient(100deg,#000 0,transparent 55%)}
+.sun{position:absolute;z-index:-2;right:9vw;top:9%;width:min(50vw,640px);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle at 40% 35%,#ffe27a 0,#ffbd3a 45%,#ff9a24 100%);box-shadow:0 0 120px 30px rgba(255,190,60,.45)}
+.giant{position:absolute;z-index:-1;left:57%;top:44%;translate:-50% -50%;font:400 clamp(9rem,28vw,27rem)/.8 Anton,Impact,sans-serif;text-transform:uppercase;
+  color:transparent;-webkit-text-stroke:2px rgba(255,243,220,.38);white-space:nowrap;user-select:none;pointer-events:none}
+.foto{position:absolute;z-index:1;right:-3vw;bottom:0;width:min(66vw,1040px);filter:drop-shadow(-12px 10px 40px rgba(90,20,0,.45));will-change:transform}
+.hero-txt{position:relative;z-index:4;padding:130px var(--pad) 150px;max-width:min(100%,780px);margin-left:max(0px,calc((100vw - 1240px)/2 - 10px))}
+.hero h1{margin:22px 0 26px}
+.hero h1 .l1{display:block;font-size:clamp(2.6rem,7vw,5.8rem);color:var(--cream);text-shadow:0 4px 0 rgba(120,25,0,.45)}
+.hero h1 .l2{display:block;font-size:clamp(4.4rem,10.2vw,9.4rem);margin-top:.06em;margin-left:-.04em;white-space:nowrap}
+.hero .eyebrow{color:var(--ink);background:var(--cream);padding:.55em 1.1em;border-radius:999px;box-shadow:0 4px 0 rgba(0,0,0,.25)}
+.hero .eyebrow::before{background:var(--red);box-shadow:none;animation:none}
+.lead{max-width:30em;font-size:clamp(1.05rem,1.6vw,1.3rem);font-weight:600;color:#fff;text-shadow:0 2px 12px rgba(120,25,0,.5);margin-bottom:34px}
+.badge{position:absolute;z-index:5;right:3.5vw;top:130px;width:128px;height:128px;border-radius:50%;background:var(--ink);display:grid;place-items:center;text-decoration:none;
+  box-shadow:0 8px 0 rgba(0,0,0,.3);transition:transform .25s}
+.badge:hover{transform:scale(1.08) rotate(-6deg)}
+.badge svg.ring{position:absolute;inset:0;animation:spin 16s linear infinite}
+.badge svg.ring text{font:800 10.5px Archivo,sans-serif;letter-spacing:.22em;fill:var(--cream);text-transform:uppercase}
+.badge .play{width:44px;height:44px;border-radius:50%;background:var(--orange);display:grid;place-items:center}
+.badge .play svg{width:18px;margin-left:3px;fill:var(--ink)}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ---- faixas cruzadas ---- */
+.strips{position:relative;z-index:6;height:150px;margin-top:-92px;overflow:hidden;pointer-events:none}
+.strip{position:absolute;left:-6%;width:112%;top:40px;overflow:hidden;padding:.35em 0;font:400 clamp(1.5rem,3vw,2.3rem)/1 Anton,Impact,sans-serif;text-transform:uppercase;white-space:nowrap}
+.strip.s1{background:var(--ink);color:var(--cream);transform:rotate(-1.8deg);z-index:2;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.strip.s2{background:var(--yellow);color:var(--ink);transform:rotate(1.5deg);z-index:1}
+.track{display:inline-flex;gap:1.1em;animation:mq 28s linear infinite}
+.s2 .track{animation-direction:reverse;animation-duration:34s}
+.track i{font-style:normal;color:var(--orange)}
+.s2 .track i{color:var(--red)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---- NEWSTALGIA ---- */
+.feat{position:relative;padding:clamp(80px,12vw,150px) 0;background:linear-gradient(var(--ink),var(--ink2));overflow:hidden}
+.feat::before{content:"";position:absolute;width:60vw;aspect-ratio:1;right:-20vw;top:-10vw;border-radius:50%;background:radial-gradient(circle,rgba(255,107,26,.28),transparent 65%);pointer-events:none}
+.feat-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,7vw,110px);align-items:center;position:relative}
+.cover-wrap{position:relative;rotate:-3deg;max-width:520px;width:100%}
+.cover-wrap::before{content:"";position:absolute;inset:0;translate:20px 20px;background:var(--orange);border-radius:6px}
+.cover-wrap::after{content:"";position:absolute;inset:0;translate:-14px -14px;border:2px solid var(--yellow);border-radius:6px}
+.cover{position:relative;z-index:1;width:100%;border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.55)}
+.sticker{position:absolute;z-index:2;top:-22px;right:-18px;rotate:10deg;background:var(--pink);color:var(--cream);font:400 1.5rem/1 Anton,sans-serif;text-transform:uppercase;padding:.45em .8em;
+  clip-path:polygon(0 8%,100% 0,96% 60%,100% 100%,4% 94%,0 55%);filter:drop-shadow(0 4px 0 rgba(0,0,0,.4))}
+.feat h2{margin:16px 0 22px;font-size:clamp(2.4rem,5.4vw,4.8rem)}
+.feat p.t{max-width:32em;font-size:1.1rem;color:rgba(255,243,220,.85);margin-bottom:30px}
+.eq{display:flex;align-items:flex-end;gap:4px;height:54px;margin-bottom:34px}
+.eq i{flex:1;max-width:9px;height:100%;background:var(--orange);border-radius:3px;transform-origin:bottom;transform:scaleY(.18);animation:eq var(--t,1s) ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.eq i:nth-child(4n){background:var(--yellow)}
+@keyframes eq{to{transform:scaleY(1)}}
+
+/* ---- HITS ---- */
+.hits{padding:clamp(70px,10vw,130px) 0;background:var(--cream);color:var(--ink);position:relative}
+.hits .eyebrow{color:var(--red)}
+.hits h2{margin:14px 0 clamp(30px,5vw,56px)}
+.hits h2 em{font-style:normal;color:var(--orange);-webkit-text-stroke:0}
+.row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,2vw,28px)}
+.card{display:block;text-decoration:none;color:inherit;transition:transform .3s}
+.card:hover{transform:translateY(-8px) rotate(-1deg)}
+.art{position:relative;aspect-ratio:1;border-radius:6px;overflow:hidden;box-shadow:0 14px 30px rgba(20,10,6,.28);background:var(--ink)}
+.art img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .art img{transform:scale(1.07)}
+.art .pl{position:absolute;inset:auto 12px 12px auto;width:48px;height:48px;border-radius:50%;background:var(--orange);display:grid;place-items:center;opacity:0;translate:0 10px;transition:.3s;box-shadow:0 4px 0 rgba(0,0,0,.3)}
+.art .pl svg{width:18px;margin-left:3px;fill:var(--ink)}
+.card:hover .pl,.card:focus-visible .pl{opacity:1;translate:0 0}
+.card h3{font-size:clamp(1.15rem,1.7vw,1.5rem);margin:16px 0 4px}
+.card p{font-size:.82rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(20,10,6,.6)}
+@media (min-width:901px){.card h3{min-height:2em}}
+.more{margin-top:clamp(30px,5vw,56px);display:flex;justify-content:center}
+
+/* ---- CONTRATE ---- */
+.book{position:relative;padding:clamp(80px,11vw,140px) 0;background:radial-gradient(80% 90% at 15% 20%,#ff9a2e,var(--orange) 50%,#d6360b);overflow:hidden;color:var(--ink)}
+.book::before{content:"";position:absolute;inset:0;opacity:.45;background:radial-gradient(rgba(110,25,0,.5) 1.3px,transparent 1.7px) 0 0/10px 10px;-webkit-mask:linear-gradient(260deg,#000,transparent 55%);mask:linear-gradient(260deg,#000,transparent 55%)}
+.book-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(36px,6vw,100px);align-items:center;position:relative}
+.book .eyebrow{color:var(--ink)}
+.book h2{margin:14px 0 22px;color:var(--cream);text-shadow:0 5px 0 rgba(120,25,0,.4)}
+.book p.t{max-width:30em;font-size:1.15rem;font-weight:600;margin-bottom:30px}
+.nums{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.form{background:var(--ink);color:var(--cream);padding:clamp(24px,3.4vw,42px);border-radius:14px;box-shadow:14px 14px 0 rgba(20,10,6,.28);display:grid;gap:16px}
+.form h3{font-size:1.9rem;color:var(--yellow)}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form label{display:grid;gap:7px;font-weight:700;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,243,220,.75)}
+.form input,.form select,.form textarea{font:inherit;font-weight:600;font-size:1rem;letter-spacing:0;text-transform:none;color:var(--cream);background:rgba(255,243,220,.07);border:2px solid rgba(255,243,220,.16);border-radius:10px;padding:.85em 1em;width:100%;transition:border-color .2s,background .2s}
+.form select option{color:var(--ink)}
+.form textarea{resize:vertical;min-height:90px}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--yellow);background:rgba(255,243,220,.12)}
+.form .btn{justify-content:center;margin-top:6px}
+.form small{font-size:.78rem;color:rgba(255,243,220,.55)}
+
+/* ---- FOOTER ---- */
+footer{padding:56px 0 40px;background:var(--ink);text-align:center}
+footer img{height:54px;width:auto;margin:0 auto 26px}
+footer nav{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:center;margin-bottom:26px}
+footer nav a{text-decoration:none;font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+footer nav a:hover{opacity:1;color:var(--yellow)}
+footer small{display:block;color:rgba(255,243,220,.45);font-size:.8rem}
+
+/* ---- entrada ao rolar ---- */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1) var(--dl,0s),transform .8s cubic-bezier(.2,.7,.2,1) var(--dl,0s)}
+.js .rv.in{opacity:1;transform:none}
+
+/* ---- MOBILE ---- */
+@media (max-width:900px){
+  .nav ul{display:none}
+  .nav .btn{margin-left:auto}
+  .hero{align-items:flex-start}
+  .hero-txt{padding:104px var(--pad) 104vw;max-width:100%;margin-left:0}
+  .hero h1 .l1{font-size:clamp(2.4rem,11vw,4rem)}
+  .hero h1 .l2{font-size:clamp(3rem,15.2vw,8rem)}
+  .foto{width:124vw;right:-16vw}
+  .sun{width:88vw;right:-18vw;top:auto;bottom:12vw}
+  .giant{left:50%;top:auto;bottom:6vw;translate:-50% 0;font-size:62vw}
+  .badge{right:5vw;top:104px;width:96px;height:96px}
+  .badge .play{width:34px;height:34px}
+  .feat-grid,.book-grid{grid-template-columns:1fr}
+  .cover-wrap{max-width:380px;margin:0 auto 16px}
+  .row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin-inline:calc(-1*var(--pad));padding:6px var(--pad) 24px;scrollbar-width:none}
+  .row::-webkit-scrollbar{display:none}
+  .card{flex:0 0 62vw;max-width:260px;scroll-snap-align:start}
+  .f2{grid-template-columns:1fr}
+  .strips{margin-top:-74px}
+}
+@media (max-width:480px){
+  .nav .btn{white-space:nowrap;padding:.7em 1.05em;font-size:.72rem}
+  .nav img{height:28px}
+  .hero .eyebrow{font-size:.7rem;padding:.5em .95em}
+  .badge{top:auto;bottom:27vw;right:auto;left:4vw;width:84px;height:84px}
+  .cta .btn{width:100%;justify-content:center}
+  .more .btn{width:100%;justify-content:center}
+  .nums .btn{width:100%;justify-content:center}
+  .card{flex-basis:70vw}
+  .sticker{right:-6px}
+  .feat h2{font-size:clamp(2.2rem,11vw,3.4rem)}
+}
+@media (max-width:340px){.hero h1 .l1{font-size:2.2rem}.btn{font-size:.85rem;padding:.95em 1.3em}}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a href="#topo" aria-label="Felipe Farra — início"><img src="assets/logo.png" alt="Felipe Farra" width="154" height="34"></a>
+    <ul>
+      <li><a href="#ouca">Ouça</a></li>
+      <li><a href="#hits">Hits</a></li>
+      <li><a href="#contrate">Contrate</a></li>
+    </ul>
+    <a class="btn hot" href="#contrate">Contratar show</a>
+  </div>
+</nav>
+
+<header class="hero" id="topo">
+  <div class="sun" aria-hidden="true"></div>
+  <div class="giant" aria-hidden="true" data-par="-14">Forró</div>
+  <img class="foto" src="assets/felipe.webp" alt="Felipe Farra cantando com o microfone na mão" width="1000" height="845" fetchpriority="high" data-par="10">
+
+  <div class="hero-txt">
+    <span class="eyebrow">Novo CD · Newstalgia 2.0</span>
+    <h1>
+      <span class="l1">Eu sou</span>
+      <span class="l2" data-ransom="A FARRA">A farra</span>
+    </h1>
+    <p class="lead">Forró pra cantar de ponta a ponta. Ouça o novo CD e leve o Felipe Farra pro seu evento.</p>
+    <div class="cta">
+      <a class="btn solid" href="https://suamusica.com.br/FelipeFarraFF/newstalgia-2-0-felipe-farra" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg> Ouvir agora
+      </a>
+      <a class="btn line" href="#contrate">Contratar show</a>
+    </div>
+  </div>
+
+  <a class="badge" href="#ouca" aria-label="Ir para o CD Newstalgia 2.0">
+    <svg class="ring" viewBox="0 0 128 128" aria-hidden="true">
+      <defs><path id="c" d="M64 64m-49 0a49 49 0 1 1 98 0a49 49 0 1 1-98 0"/></defs>
+      <text><textPath href="#c">Ouça o novo CD • Newstalgia 2.0 • </textPath></text>
+    </svg>
+    <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v18l15-9z"/></svg></span>
+  </a>
+</header>
+
+<div class="strips" aria-hidden="true">
+  <div class="strip s1"><div class="track" data-mq="Eu sou a farra|Newstalgia 2.0|Forró|Felipe Farra"></div></div>
+  <div class="strip s2"><div class="track" data-mq="Ouça agora|Contrate o show|Bora pra farra|Felipe Farra"></div></div>
+</div>
+
+<main>
+<section class="feat" id="ouca">
+  <div class="wrap feat-grid">
+    <div class="cover-wrap rv">
+      <img class="cover" src="assets/capa-newstalgia.jpg" alt="Capa do CD Newstalgia 2.0, do Felipe Farra" width="500" height="500" loading="lazy">
+      <span class="sticker">Novo!</span>
+    </div>
+    <div class="feat-txt rv" style="--dl:.12s">
+      <span class="eyebrow">Ouça agora</span>
+      <h2 data-ransom="NEWSTALGIA 2.0">Newstalgia 2.0</h2>
+      <p class="t">O CD novo do Felipe Farra já está no ar. Dá o play no Sua Música e leva a farra pra onde você for.</p>
+      <div class="eq" aria-hidden="true"></div>
+      <div class="cta">
+        <a class="btn hot" href="https://suamusica.com.br/FelipeFarraFF/newstalgia-2-0-felipe-farra" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg> Ouvir no Sua Música
+        </a>
+        <a class="btn line" href="https://www.instagram.com/felipefarra/" target="_blank" rel="noopener">@felipefarra</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hits" id="hits">
+  <div class="wrap">
+    <span class="eyebrow rv">Discografia</span>
+    <h2 class="rv">Os hits da <em>farra</em></h2>
+    <div class="row">
+      <a class="card rv" href="https://suamusica.com.br/FelipeFarraFF/newstalgia-2-0-felipe-farra" target="_blank" rel="noopener">
+        <div class="art"><img src="assets/capa-newstalgia.jpg" alt="" loading="lazy"><span class="pl"><svg viewBox="0 0 24 24"><path d="M5 3v18l15-9z"/></svg></span></div>
+        <h3>Newstalgia 2.0</h3><p>Sua Música</p>
+      </a>
+      <a class="card rv" style="--dl:.06s" href="https://open.spotify.com/album/4EiRHwjhmB3X8SQxZf4ekR" target="_blank" rel="noopener">
+        <div class="art"><img src="assets/capa-vaiserfoda.jpg" alt="" loading="lazy"><span class="pl"><svg viewBox="0 0 24 24"><path d="M5 3v18l15-9z"/></svg></span></div>
+        <h3>Vai Ser Foda</h3><p>com Luan Estilizado · Spotify</p>
+      </a>
+      <a class="card rv" style="--dl:.12s" href="https://open.spotify.com/search/Covarde%20Felipe%20Farra" target="_blank" rel="noopener">
+        <div class="art"><img src="assets/capa-covarde.jpg" alt="" loading="lazy"><span class="pl"><svg viewBox="0 0 24 24"><path d="M5 3v18l15-9z"/></svg></span></div>
+        <h3>Covarde</h3><p>Spotify</p>
+      </a>
+      <a class="card rv" style="--dl:.18s" href="https://www.amazon.com/Terminou-Terminado-Felipe-Farra-Oficial/dp/B07VGJXYCH" target="_blank" rel="noopener">
+        <div class="art"><img src="assets/capa-terminou.jpg" alt="" loading="lazy"><span class="pl"><svg viewBox="0 0 24 24"><path d="M5 3v18l15-9z"/></svg></span></div>
+        <h3>Terminou Tá Terminado</h3><p>Amazon Music</p>
+      </a>
+      <a class="card rv" style="--dl:.24s" href="https://www.deezer.com/br/album/912001141" target="_blank" rel="noopener">
+        <div class="art"><img src="assets/capa-galopa.jpg" alt="" loading="lazy"><span class="pl"><svg viewBox="0 0 24 24"><path d="M5 3v18l15-9z"/></svg></span></div>
+        <h3>Galopa Minha Vaqueira</h3><p>com Marcynho Sensação e Thúllio Milionário · Deezer</p>
+      </a>
+    </div>
+    <div class="more rv"><a class="btn solid" href="https://suamusica.com.br/FelipeFarraFF" target="_blank" rel="noopener">Ver todos os CDs</a></div>
+  </div>
+</section>
+
+<section class="book" id="contrate">
+  <div class="wrap book-grid">
+    <div class="rv">
+      <span class="eyebrow">Shows e eventos</span>
+      <h2>Bora fechar a sua farra?</h2>
+      <p class="t">Conta o que você está planejando e a mensagem já sai pronta no WhatsApp. Se preferir, chama direto:</p>
+      <div class="nums">
+        <a class="btn solid" href="https://wa.me/5581981558222?text=Ol%C3%A1!%20Quero%20contratar%20o%20show%20do%20Felipe%20Farra" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 3.9A10 10 0 0 0 3.6 15.9L2 22l6.3-1.6A10 10 0 1 0 20 3.9zM12 20.3a8.3 8.3 0 0 1-4.2-1.2l-.3-.2-3.7.9 1-3.6-.2-.4A8.3 8.3 0 1 1 12 20.3zm4.6-6.2c-.3-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.8 6.8 0 0 1-3.4-3c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.800 11.800 0 0 0 4.500 4c1.700.7 2.400.8 3.200.7a2.700 2.700 0 0 0 1.800-1.300 2.200 2.200 0 0 0 .2-1.300c-.1-.1-.3-.2-.6-.3z"/></svg>
+          (81) 98155-8222
+        </a>
+        <a class="btn solid" href="https://wa.me/5582998379613?text=Ol%C3%A1!%20Quero%20contratar%20o%20show%20do%20Felipe%20Farra" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 3.9A10 10 0 0 0 3.6 15.9L2 22l6.3-1.6A10 10 0 1 0 20 3.9zM12 20.3a8.3 8.3 0 0 1-4.2-1.2l-.3-.2-3.7.9 1-3.6-.2-.4A8.3 8.3 0 1 1 12 20.3zm4.6-6.2c-.3-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.8 6.8 0 0 1-3.4-3c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.800 11.800 0 0 0 4.500 4c1.700.7 2.400.8 3.200.7a2.700 2.700 0 0 0 1.800-1.300 2.200 2.200 0 0 0 .2-1.300c-.1-.1-.3-.2-.6-.3z"/></svg>
+          (82) 99837-9613
+        </a>
+      </div>
+    </div>
+
+    <form class="form rv" id="form" style="--dl:.12s">
+      <h3>Peça seu orçamento</h3>
+      <label>Seu nome<input name="nome" required autocomplete="name" placeholder="Como podemos te chamar?"></label>
+      <div class="f2">
+        <label>Cidade / UF<input name="cidade" required placeholder="Ex.: Recife / PE"></label>
+        <label>Data do evento<input name="data" type="date"></label>
+      </div>
+      <div class="f2">
+        <label>Tipo de evento
+          <select name="tipo">
+            <option>Festa particular</option><option>Evento da cidade</option><option>Casa de show / bar</option><option>Festival</option><option>Outro</option>
+          </select>
+        </label>
+        <label>Falar com
+          <select name="num"><option value="5581981558222">(81) 98155-8222</option><option value="5582998379613">(82) 99837-9613</option></select>
+        </label>
+      </div>
+      <label>Detalhes (opcional)<textarea name="msg" placeholder="Local, horário, público esperado…"></textarea></label>
+      <button class="btn hot" type="submit">Chamar no WhatsApp</button>
+      <small>Ao enviar, o WhatsApp abre com a mensagem pronta. Nada é guardado neste site.</small>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo.png" alt="Felipe Farra" width="244" height="54" loading="lazy">
+    <nav aria-label="Rodapé">
+      <a href="https://www.instagram.com/felipefarra/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://suamusica.com.br/FelipeFarraFF" target="_blank" rel="noopener">Sua Música</a>
+      <a href="#contrate">Contratar show</a>
+    </nav>
+    <small>© 2026 Felipe Farra · Eu sou a farra</small>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const $ = (s, r = document) => [...r.querySelectorAll(s)];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // letras recortadas
+  const P = [['#ff3d7f','#fff3dc'],['#ffc933','#140a06'],['#1b9be0','#fff3dc'],['#fff3dc','#e5301c'],['#140a06','#ffc933'],['#27b26a','#140a06']];
+  $('[data-ransom]').forEach((el, k) => {
+    const t = el.dataset.ransom;
+    el.textContent = '';
+    el.insertAdjacentHTML('beforeend', `<span class="sr">${t}</span>`);
+    let i = 0;
+    t.split(' ').forEach((word, wi) => {
+      if (wi) el.append(' ');
+      const w = document.createElement('span');
+      w.className = 'w'; w.setAttribute('aria-hidden', 'true');
+      [...word].forEach(c => {
+        const s = document.createElement('span');
+        s.className = 'rl'; s.textContent = c;
+        const p = P[(i + k * 2) % P.length];
+        s.style.cssText = `--bg:${p[0]};--fg:${p[1]};--r:${(i * 37 + k * 11) % 9 - 4}deg;--y:${((i * 23) % 7 - 3) * .02}em`;
+        w.append(s); i++;
+      });
+      el.append(w);
+    });
+  });
+
+  // faixas rolando (conteúdo duplicado = loop contínuo)
+  $('[data-mq]').forEach(el => {
+    const item = el.dataset.mq.split('|').map(t => `<span>${t}</span><i>✦</i>`).join('');
+    el.innerHTML = item.repeat(4);
+  });
+
+  // equalizador
+  const eq = $('.eq')[0];
+  if (eq) eq.innerHTML = Array.from({ length: 40 }, () =>
+    `<i style="--t:${(.45 + Math.random() * .9).toFixed(2)}s;--d:-${(Math.random() * 1.2).toFixed(2)}s"></i>`).join('');
+
+  // entrada ao rolar
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15 });
+  $('.rv').forEach(el => io.observe(el));
+
+  // nav com fundo depois de rolar
+  const nav = $('#nav')[0];
+  const onScroll = () => nav.classList.toggle('on', scrollY > 40);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // parallax leve no hero (só com mouse)
+  const hero = $('.hero')[0];
+  if (!reduce && matchMedia('(hover:hover) and (min-width:901px)').matches) {
+    const els = $('[data-par]');
+    hero.addEventListener('pointermove', e => {
+      const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
+      els.forEach(el => el.style.transform = `translate(${x * el.dataset.par}px,${y * el.dataset.par * .6}px)`);
+    });
+  }
+
+  // formulário -> WhatsApp
+  $('#form')[0].addEventListener('submit', e => {
+    e.preventDefault();
+    const f = Object.fromEntries(new FormData(e.target));
+    const d = f.data ? f.data.split('-').reverse().join('/') : 'a combinar';
+    const txt = `Olá! Meu nome é ${f.nome}. Quero contratar o show do Felipe Farra.\n\nEvento: ${f.tipo}\nCidade: ${f.cidade}\nData: ${d}` + (f.msg ? `\nDetalhes: ${f.msg}` : '');
+    open(`https://wa.me/${f.num}?text=${encodeURIComponent(txt)}`, '_blank', 'noopener');
+  });
+})();
+</script>
+</body>
+</html>
